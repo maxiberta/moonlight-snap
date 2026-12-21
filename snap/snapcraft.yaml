@@ -121,6 +121,7 @@ parts:
       - libsdl2-ttf-dev
       - libva-dev
       - libdav1d-dev
+      - libexpat1-dev
     stage-packages:
       - libasound2t64
       - libasyncns0
@@ -194,7 +195,7 @@ parts:
   ffmpeg:
     plugin: autotools
     source: https://github.com/cgutman/FFmpeg.git
-    source-branch: moonlight_9.0.2_r1
+    source-branch: moonlight_9.1_r1
     source-depth: 1
     autotools-configure-parameters:
       - --fatal-warnings
